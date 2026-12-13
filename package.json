@@ -46,7 +46,7 @@
     "eslint-config-next": "16.5.1",
     "prettier": "^3.10.2",
     "tailwindcss": "^4",
-    "typescript": "^7"
+    "typescript": "^5"
   },
   "description": "Answer six questions, get a running SaaS: marketing site, auth, database, billing, analytics and admin — provisioned by your coding agent.",
   "license": "MIT",
