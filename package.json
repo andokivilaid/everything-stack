@@ -26,7 +26,7 @@
     "@polar-sh/nextjs": "^1.1.2",
     "@polar-sh/sdk": "^1.0.2",
     "clsx": "^2.1.1",
-    "convex": "^1.51.1",
+    "convex": "^1.51.2",
     "lucide-react": "^1.89.0",
     "next": "16.4.3",
     "posthog-js": "^1.458.3",
